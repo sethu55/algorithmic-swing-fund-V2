@@ -16,8 +16,8 @@
         "Laurus Labs (Ancillary)": {
             "entry_date": "2026-10-26 09:21",
             "entry_price": 2053.8,
-            "highest": 2505.0,
-            "stop": 2004.0,
+            "highest": 2573.7,
+            "stop": 2058.96,
             "shares": 12,
             "capital_deployed": 24682.568400000004
         },
@@ -32,7 +32,7 @@
         "L&T (Main)": {
             "entry_date": "2026-11-25 13:29",
             "entry_price": 4156.0,
-            "highest": 4156.0,
+            "highest": 4200.0,
             "stop": 3532.6,
             "shares": 6,
             "capital_deployed": 24973.404
