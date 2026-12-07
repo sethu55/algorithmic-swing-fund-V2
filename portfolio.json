@@ -16,16 +16,16 @@
         "Laurus Labs (Ancillary)": {
             "entry_date": "2026-10-26 09:21",
             "entry_price": 2053.8,
-            "highest": 2592.0,
-            "stop": 2073.6,
+            "highest": 2752.0,
+            "stop": 2201.6,
             "shares": 12,
             "capital_deployed": 24682.568400000004
         },
         "GAIL (Main)": {
             "entry_date": "2026-11-03 11:19",
             "entry_price": 181.75,
-            "highest": 192.28,
-            "stop": 154.48749999999998,
+            "highest": 196.41,
+            "stop": 157.12800000000001,
             "shares": 137,
             "capital_deployed": 24937.099625
         },
