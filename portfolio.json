@@ -24,8 +24,8 @@
         "GAIL (Main)": {
             "entry_date": "2026-11-03 11:19",
             "entry_price": 181.75,
-            "highest": 196.41,
-            "stop": 157.12800000000001,
+            "highest": 201.0,
+            "stop": 160.8,
             "shares": 137,
             "capital_deployed": 24937.099625
         },
