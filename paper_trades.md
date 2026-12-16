@@ -8,7 +8,7 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 100,000.00 |
-| **Current Portfolio Value** | **INR 107,767.71** |
+| **Current Portfolio Value** | **INR 107,717.04** |
 | **Available Cash** | INR 3,182.71 |
 | **Total Realized P&L** | INR -2,185.40 (-2.19%) |
 | **Estimated STCG Tax** | INR 0.00 |
@@ -17,10 +17,10 @@
 ## Active Positions
 | Date | Company | Shares | Entry Price | Trailing Stop | Current Price | Unrealized P&L |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-09-01 08:54 | **Solar Ind (Ancillary)** | 1 | INR 19980.00 | INR 17964.00 | INR 20180.00 | 1.00% (INR 200.00) |
-| 2026-10-26 09:21 | **Laurus Labs (Ancillary)** | 12 | INR 2053.80 | INR 2271.20 | INR 2839.00 | 38.23% (INR 9,422.40) |
-| 2026-11-03 11:19 | **GAIL (Main)** | 137 | INR 181.75 | INR 161.38 | INR 186.20 | 2.45% (INR 609.65) |
-| 2026-12-03 12:05 | **BHEL (Main)** | 56 | INR 445.80 | INR 378.93 | INR 443.35 | -0.55% (INR -137.20) |
+| 2026-09-01 08:54 | **Solar Ind (Ancillary)** | 1 | INR 19980.00 | INR 17964.00 | INR 20185.00 | 1.03% (INR 205.00) |
+| 2026-10-26 09:21 | **Laurus Labs (Ancillary)** | 12 | INR 2053.80 | INR 2271.20 | INR 2838.70 | 38.22% (INR 9,418.80) |
+| 2026-11-03 11:19 | **GAIL (Main)** | 137 | INR 181.75 | INR 161.38 | INR 186.29 | 2.50% (INR 621.98) |
+| 2026-12-03 12:05 | **BHEL (Main)** | 56 | INR 445.80 | INR 378.93 | INR 442.20 | -0.81% (INR -201.60) |
 
 ## Closed Trade History
 | Entry | Exit | Company | Entry Price | Exit Price | Shares Sold | Realized P&L | Reason |
