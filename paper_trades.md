@@ -8,23 +8,24 @@
 | Metric | Value |
 | :--- | :--- |
 | **Starting Balance** | INR 100,000.00 |
-| **Current Portfolio Value** | **INR 107,162.28** |
-| **Available Cash** | INR 3,182.71 |
-| **Total Realized P&L** | INR -2,185.40 (-2.19%) |
+| **Current Portfolio Value** | **INR 107,222.02** |
+| **Available Cash** | INR 7,347.52 |
+| **Total Realized P&L** | INR -1,213.62 (-1.21%) |
 | **Estimated STCG Tax** | INR 0.00 |
-| **Win Rate** | 52.4% (21 Trades) |
+| **Win Rate** | 54.5% (22 Trades) |
 
 ## Active Positions
 | Date | Company | Shares | Entry Price | Trailing Stop | Current Price | Unrealized P&L |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-09-01 08:54 | **Solar Ind (Ancillary)** | 1 | INR 19980.00 | INR 17964.00 | INR 19900.00 | -0.40% (INR -80.00) |
-| 2026-10-26 09:21 | **Laurus Labs (Ancillary)** | 12 | INR 2053.80 | INR 2271.20 | INR 2745.00 | 33.65% (INR 8,294.40) |
-| 2026-11-03 11:19 | **GAIL (Main)** | 137 | INR 181.75 | INR 161.38 | INR 187.01 | 2.89% (INR 720.62) |
-| 2026-12-03 12:05 | **BHEL (Main)** | 56 | INR 445.80 | INR 378.93 | INR 455.70 | 2.22% (INR 554.40) |
+| 2026-09-01 08:54 | **Solar Ind (Ancillary)** | 1 | INR 19980.00 | INR 17964.00 | INR 19755.00 | -1.13% (INR -225.00) |
+| 2026-10-26 09:21 | **Laurus Labs (Ancillary)** | 12 | INR 2053.80 | INR 2271.20 | INR 2735.60 | 33.20% (INR 8,181.60) |
+| 2026-12-03 12:05 | **BHEL (Main)** | 56 | INR 445.80 | INR 378.93 | INR 456.80 | 2.47% (INR 616.00) |
+| 2026-12-18 10:01 | **L&T (Main)** | 5 | INR 4342.30 | INR 3690.95 | INR 4342.30 | 0.00% (INR 0.00) |
 
 ## Closed Trade History
 | Entry | Exit | Company | Entry Price | Exit Price | Shares Sold | Realized P&L | Reason |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-03 11:19 | 2026-12-18 10:01 | **GAIL (Main)** | INR 181.75 | INR 189.40 | 137 | INR 971.78 | Structural Trend Broken (Below 50 DMA) |
 | 2026-11-25 13:29 | 2026-12-03 12:05 | **L&T (Main)** | INR 4156.00 | INR 4130.00 | 6 | INR -230.57 | Structural Trend Broken (Below 50 DMA) |
 | 2026-10-21 14:29 | 2026-11-25 13:29 | **HAL (Ancillary)** | INR 4854.40 | INR 4936.00 | 5 | INR 334.57 | Structural Trend Broken (Below 50 DMA) |
 | 2026-10-05 10:50 | 2026-11-03 11:19 | **Cyient (Ancillary)** | INR 1140.20 | INR 1139.20 | 21 | INR -92.80 | Structural Trend Broken (Below 50 DMA) |
@@ -39,4 +40,3 @@
 | 2026-07-23 09:07 | 2026-08-31 10:05 | **HAL (Ancillary)** | INR 4570.00 | INR 4801.60 | 5 | INR 1,087.71 | Structural Trend Broken (Below 50 DMA) |
 | 2026-07-15 08:35 | 2026-08-06 11:54 | **Solar Ind (Ancillary)** | INR 18390.00 | INR 18496.00 | 1 | INR 50.67 | Structural Trend Broken (Below 50 DMA) |
 | 2026-07-20 06:35 | 2026-08-05 06:11 | **BHEL (Main)** | INR 415.50 | INR 411.80 | 60 | INR -296.46 | Structural Trend Broken (Below 50 DMA) |
-| 2026-07-03 06:50 | 2026-08-03 06:47 | **Godrej Ind (Main)** | INR 1210.00 | INR 1344.50 | 20 | INR 2,613.37 | Structural Trend Broken (Below 50 DMA) |

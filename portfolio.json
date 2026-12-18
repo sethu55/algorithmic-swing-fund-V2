@@ -1,8 +1,8 @@
 {
     "starting_balance": 100000.0,
-    "cash": 3182.71197500002,
-    "realized_pnl": -2185.40279999998,
-    "trades_won": 11,
+    "cash": 7347.52302500002,
+    "realized_pnl": -1213.6241249999784,
+    "trades_won": 12,
     "trades_lost": 10,
     "active_positions": {
         "Solar Ind (Ancillary)": {
@@ -21,21 +21,21 @@
             "shares": 12,
             "capital_deployed": 24682.568400000004
         },
-        "GAIL (Main)": {
-            "entry_date": "2026-11-03 11:19",
-            "entry_price": 181.75,
-            "highest": 201.72,
-            "stop": 161.376,
-            "shares": 137,
-            "capital_deployed": 24937.099625
-        },
         "BHEL (Main)": {
             "entry_date": "2026-12-03 12:05",
             "entry_price": 445.8,
-            "highest": 455.7,
+            "highest": 456.8,
             "stop": 378.93,
             "shares": 56,
             "capital_deployed": 25002.247199999998
+        },
+        "L&T (Main)": {
+            "entry_date": "2026-12-18 10:01",
+            "entry_price": 4342.3,
+            "highest": 4342.3,
+            "stop": 3690.955,
+            "shares": 5,
+            "capital_deployed": 21744.06725
         }
     },
     "closed_trades": [
@@ -247,6 +247,16 @@
             "exit_price": 4130.0,
             "shares_sold": 6,
             "pnl": -230.5739999999969,
+            "reason": "Structural Trend Broken (Below 50 DMA)"
+        },
+        {
+            "comp": "GAIL (Main)",
+            "entry_date": "2026-11-03 11:19",
+            "exit_date": "2026-12-18 10:01",
+            "entry_price": 181.75,
+            "exit_price": 189.4,
+            "shares_sold": 137,
+            "pnl": 971.7786750000014,
             "reason": "Structural Trend Broken (Below 50 DMA)"
         }
     ]
