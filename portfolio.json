@@ -1,8 +1,8 @@
 {
     "starting_balance": 100000.0,
-    "cash": 7347.52302500002,
-    "realized_pnl": -1213.6241249999784,
-    "trades_won": 12,
+    "cash": 19431.29882500002,
+    "realized_pnl": 6477.97327500002,
+    "trades_won": 13,
     "trades_lost": 10,
     "active_positions": {
         "Solar Ind (Ancillary)": {
@@ -12,14 +12,6 @@
             "stop": 17964.0,
             "shares": 1,
             "capital_deployed": 20009.97
-        },
-        "Laurus Labs (Ancillary)": {
-            "entry_date": "2026-10-26 09:21",
-            "entry_price": 2053.8,
-            "highest": 2916.0,
-            "stop": 2332.8,
-            "shares": 12,
-            "capital_deployed": 24682.568400000004
         },
         "BHEL (Main)": {
             "entry_date": "2026-12-03 12:05",
@@ -36,6 +28,14 @@
             "stop": 3690.955,
             "shares": 5,
             "capital_deployed": 21744.06725
+        },
+        "Data Patterns (Main)": {
+            "entry_date": "2027-01-01 11:49",
+            "entry_price": 5065.0,
+            "highest": 5065.0,
+            "stop": 4305.25,
+            "shares": 4,
+            "capital_deployed": 20290.39
         }
     },
     "closed_trades": [
@@ -257,6 +257,16 @@
             "exit_price": 189.4,
             "shares_sold": 137,
             "pnl": 971.7786750000014,
+            "reason": "Structural Trend Broken (Below 50 DMA)"
+        },
+        {
+            "comp": "Laurus Labs (Ancillary)",
+            "entry_date": "2026-10-26 09:21",
+            "exit_date": "2027-01-01 11:49",
+            "entry_price": 2053.8,
+            "exit_price": 2701.9,
+            "shares_sold": 12,
+            "pnl": 7691.597399999999,
             "reason": "Structural Trend Broken (Below 50 DMA)"
         }
     ]
